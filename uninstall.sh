@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 # Require root user
 if [[ $UID != 0 ]]; then

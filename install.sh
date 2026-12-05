@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 # Require root user
 if [[ $UID != 0 ]]; then
@@ -8,7 +8,7 @@ if [[ $UID != 0 ]]; then
 fi
 
 # Current dir
-DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
+DIR="$(dirname "$0")"
 
 # Install script to set the 'charge_start_threshold'
 cp "$DIR/battery_swap_fix.sh" /usr/libexec/battery_swap_fix.sh
