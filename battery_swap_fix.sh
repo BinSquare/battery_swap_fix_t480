@@ -4,7 +4,14 @@ CHOICE=0	# 0=Power, 1=Battery
 SWAP_THRESHOLD=5
 
 if [ "$#" -eq 0 ]; then
-	CHOICE=$(on_ac_power; echo $?)
+	CHOICE=1
+
+	for ps in /sys/class/power_supply/*; do
+		if [ "$(cat "$ps/type" 2>/dev/null)" = "Mains" ] && [ "$(cat "$ps/online" 2>/dev/null)" = "1" ]; then
+			CHOICE=0
+		fi
+	done
+
 else
 	if [ "$1" == "1" ]; then CHOICE=1; else CHOICE=0; fi
 fi
