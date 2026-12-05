@@ -11,7 +11,7 @@ fi
 systemctl stop battery_swap_fix.service;
 systemctl disable battery_swap_fix.service;
 
-rm /usr/local/bin/battery_swap_fix.sh
+rm /usr/libexec/battery_swap_fix.sh
 rm /etc/systemd/system/battery_swap_fix.service
 rm /etc/udev/rules.d/20-battery_swap_fix.rules
 

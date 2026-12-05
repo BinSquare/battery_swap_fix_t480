@@ -11,9 +11,9 @@ fi
 DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
 
 # Install script to set the 'charge_start_threshold'
-cp "$DIR/battery_swap_fix.sh" /usr/local/bin/battery_swap_fix.sh
-chmod 755 /usr/local/bin/battery_swap_fix.sh
-chown root: /usr/local/bin/battery_swap_fix.sh
+cp "$DIR/battery_swap_fix.sh" /usr/libexec/battery_swap_fix.sh
+chmod 755 /usr/libexec/battery_swap_fix.sh
+chown root: /usr/libexec/battery_swap_fix.sh
 
 # Install service that watches start, shutdown and standby
 cp "$DIR/battery_swap_fix.service" /etc/systemd/system/battery_swap_fix.service

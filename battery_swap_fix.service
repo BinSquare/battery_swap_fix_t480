@@ -6,8 +6,8 @@ Before=shutdown.target
 [Service]
 Type=oneshot
 RemainAfterExit=true
-ExecStart=/usr/local/bin/battery_swap_fix.sh
-ExecStop=/usr/local/bin/battery_swap_fix.sh 0
+ExecStart=/usr/libexec/battery_swap_fix.sh
+ExecStop=/usr/libexec/battery_swap_fix.sh 0
 
 [Install]
 WantedBy=multi-user.target sleep.target
