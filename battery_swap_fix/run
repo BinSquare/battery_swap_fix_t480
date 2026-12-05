@@ -1,0 +1,6 @@
+#!/bin/sh
+
+/usr/libexec/battery_swap_fix.sh
+
+# Dirty fix for oneshot service
+sv down battery_swap_fix
